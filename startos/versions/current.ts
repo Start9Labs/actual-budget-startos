@@ -1,48 +1,48 @@
 import { VersionInfo, IMPOSSIBLE } from '@start9labs/start-sdk'
 
 export const current = VersionInfo.of({
-  version: '26.11.0:0',
+  version: '26.12.0:0',
   releaseNotes: {
-    en_US: `Updated Actual Budget to 26.11.0 and start-sdk to 3.1.1.
+    en_US: `Updated Actual Budget to 26.12.0.
 
-- Automatic bank sync at a chosen interval while Actual is open, per-budget SimpleFIN credentials, reports grouped by tags, and customizable sidebar pages and start page.
-- Faster loading and lower memory use for large budgets; fixes for imports, schedules, mobile views, and interrupted budget saves.
-- Security hardening for bank connections, request logs, imports, and authentication. Changing the server password requires the current password and signs out existing sessions.
-- Private SimpleFIN bridges now require an explicit server allowlist (simplefinAllowedNetworks in /data/config.json); after updating, allow the bridge IP and restart the service before reconnecting if you use one. Public SimpleFIN needs no change.
+- Per-budget API keys, created and revoked in Security settings, let scripts download, update and bank-sync selected budgets.
+- Enable Banking and Akahu bank sync no longer require an experimental feature; budget planning extends up to 5 years ahead; "is between" date and amount filters; quarterly custom reports; a Tags page on mobile; theme accent colors.
+- Fixes for sync after importing a budget with a long history, a device with a wrong clock breaking sync for everyone, reports missing on other devices, and several Enable Banking, Akahu, Pluggy and SimpleFIN sync problems.
+- If you budget in a currency without decimals (such as yen, won or rial), re-enter budget, rule and schedule amounts you typed in that currency before this update. Goal templates are unaffected; running them again corrects the amounts they set.
 
-Full release notes: https://actualbudget.org/blog/release-26.11.0`,
-    es_ES: `Actualiza Actual Budget a 26.11.0 y start-sdk a 3.1.1.
+Full release notes: https://actualbudget.org/blog/release-26.12.0`,
+    es_ES: `Actualiza Actual Budget a 26.12.0.
 
-- Sincronización bancaria automática a intervalos mientras Actual está abierto, credenciales SimpleFIN por presupuesto, informes agrupados por etiquetas y páginas de la barra lateral y página inicial personalizables.
-- Carga más rápida y menor uso de memoria en presupuestos grandes; correcciones de importaciones, programaciones, vistas móviles y guardados interrumpidos.
-- Refuerzo de la seguridad de conexiones bancarias, registros de solicitudes, importaciones y autenticación. Cambiar la contraseña del servidor requiere la contraseña actual y cierra las sesiones existentes.
-- Los puentes SimpleFIN privados requieren una lista explícita de direcciones permitidas en el servidor (simplefinAllowedNetworks en /data/config.json); tras actualizar, permite la IP del puente y reinicia el servicio antes de reconectar si utilizas uno. SimpleFIN público no requiere cambios.
+- Claves de API por presupuesto, creadas y revocadas en los ajustes de Seguridad, que permiten a los scripts descargar, actualizar y sincronizar con el banco presupuestos seleccionados.
+- La sincronización bancaria con Enable Banking y Akahu ya no requiere una función experimental; la planificación del presupuesto llega hasta 5 años vista; filtros de fecha e importe «está entre»; informes personalizados trimestrales; una página de Etiquetas en móvil; colores de acento en los temas.
+- Correcciones de la sincronización tras importar un presupuesto con un historial largo, de un dispositivo con la hora incorrecta que rompía la sincronización para todos, de informes que faltaban en otros dispositivos y de varios problemas de sincronización con Enable Banking, Akahu, Pluggy y SimpleFIN.
+- Si presupuestas en una moneda sin decimales (como el yen, el won o el rial), vuelve a introducir los importes de presupuesto, reglas y programaciones que escribiste en esa moneda antes de esta actualización. Las plantillas de objetivos no se ven afectadas; ejecutarlas de nuevo corrige los importes que establecen.
 
-Notas completas de la versión: https://actualbudget.org/blog/release-26.11.0`,
-    de_DE: `Aktualisiert Actual Budget auf 26.11.0 und start-sdk auf 3.1.1.
+Notas completas de la versión: https://actualbudget.org/blog/release-26.12.0`,
+    de_DE: `Aktualisiert Actual Budget auf 26.12.0.
 
-- Automatische Banksynchronisierung in gewählten Intervallen bei geöffnetem Actual, SimpleFIN-Zugangsdaten pro Budget, nach Tags gruppierte Berichte sowie anpassbare Seitenleisten- und Startseiten.
-- Schnelleres Laden und geringerer Speicherverbrauch bei großen Budgets; Korrekturen für Importe, Zeitpläne, mobile Ansichten und unterbrochene Speichervorgänge.
-- Verbesserte Sicherheit für Bankverbindungen, Anfrageprotokolle, Importe und Anmeldung. Passwortänderungen erfordern das bisherige Serverpasswort und melden bestehende Sitzungen ab.
-- Private SimpleFIN-Bridges benötigen eine ausdrückliche Freigabeliste im Server (simplefinAllowedNetworks in /data/config.json); bei Nutzung einer privaten Bridge nach dem Update deren IP freigeben und den Dienst vor dem erneuten Verbinden neu starten. Öffentliches SimpleFIN erfordert keine Änderung.
+- API-Schlüssel pro Budget, erstellt und widerrufen in den Sicherheitseinstellungen, erlauben Skripten, ausgewählte Budgets herunterzuladen, zu aktualisieren und mit der Bank zu synchronisieren.
+- Die Banksynchronisierung über Enable Banking und Akahu erfordert keine experimentelle Funktion mehr; die Budgetplanung reicht bis zu 5 Jahre voraus; „liegt zwischen“-Filter für Datum und Betrag; vierteljährliche benutzerdefinierte Berichte; eine Tags-Seite auf Mobilgeräten; Akzentfarben für Designs.
+- Korrekturen für die Synchronisierung nach dem Import eines Budgets mit langer Historie, für ein Gerät mit falscher Uhrzeit, das die Synchronisierung für alle störte, für auf anderen Geräten fehlende Berichte sowie für mehrere Synchronisierungsprobleme mit Enable Banking, Akahu, Pluggy und SimpleFIN.
+- Wenn du in einer Währung ohne Nachkommastellen budgetierst (etwa Yen, Won oder Rial), gib Budget-, Regel- und Zeitplanbeträge, die du vor diesem Update in dieser Währung eingegeben hast, erneut ein. Zielvorlagen sind nicht betroffen; erneutes Ausführen korrigiert die von ihnen gesetzten Beträge.
 
-Vollständige Versionshinweise: https://actualbudget.org/blog/release-26.11.0`,
-    pl_PL: `Aktualizuje Actual Budget do 26.11.0 i start-sdk do 3.1.1.
+Vollständige Versionshinweise: https://actualbudget.org/blog/release-26.12.0`,
+    pl_PL: `Aktualizuje Actual Budget do 26.12.0.
 
-- Automatyczna synchronizacja bankowa w wybranych odstępach, gdy Actual jest otwarty, dane logowania SimpleFIN dla każdego budżetu, raporty grupowane według tagów oraz konfigurowalne strony paska bocznego i strona startowa.
-- Szybsze otwieranie i mniejsze zużycie pamięci przy dużych budżetach; poprawki importu, harmonogramów, widoków mobilnych i przerwanego zapisu budżetu.
-- Wzmocnione zabezpieczenia połączeń bankowych, dzienników żądań, importu i uwierzytelniania. Zmiana hasła serwera wymaga bieżącego hasła i wylogowuje istniejące sesje.
-- Prywatne mosty SimpleFIN wymagają jawnej listy dozwolonych adresów serwera (simplefinAllowedNetworks w /data/config.json); jeśli używasz takiego mostu, po aktualizacji dodaj jego IP i uruchom usługę ponownie przed połączeniem. Publiczny SimpleFIN nie wymaga zmian.
+- Klucze API dla poszczególnych budżetów, tworzone i unieważniane w ustawieniach Bezpieczeństwa, pozwalają skryptom pobierać, aktualizować i synchronizować z bankiem wybrane budżety.
+- Synchronizacja bankowa przez Enable Banking i Akahu nie wymaga już funkcji eksperymentalnej; planowanie budżetu do 5 lat naprzód; filtry daty i kwoty „pomiędzy”; kwartalne raporty niestandardowe; strona Tagów na urządzeniach mobilnych; kolory akcentu w motywach.
+- Poprawki synchronizacji po zaimportowaniu budżetu z długą historią, urządzenia z błędnym zegarem psującego synchronizację wszystkim, raportów brakujących na innych urządzeniach oraz kilku problemów z synchronizacją Enable Banking, Akahu, Pluggy i SimpleFIN.
+- Jeśli prowadzisz budżet w walucie bez części dziesiętnych (np. jen, won lub rial), wprowadź ponownie kwoty budżetu, reguł i harmonogramów wpisane w tej walucie przed tą aktualizacją. Szablony celów nie są objęte problemem; ich ponowne uruchomienie poprawia ustawione przez nie kwoty.
 
-Pełne informacje o wersji: https://actualbudget.org/blog/release-26.11.0`,
-    fr_FR: `Met à jour Actual Budget vers 26.11.0 et start-sdk vers 3.1.1.
+Pełne informacje o wersji: https://actualbudget.org/blog/release-26.12.0`,
+    fr_FR: `Met à jour Actual Budget vers 26.12.0.
 
-- Synchronisation bancaire automatique à intervalles choisis tant qu'Actual est ouvert, identifiants SimpleFIN par budget, rapports regroupés par étiquettes et personnalisation des pages de la barre latérale et de la page d'accueil.
-- Chargement plus rapide et consommation mémoire réduite pour les grands budgets ; corrections des imports, échéanciers, vues mobiles et enregistrements interrompus.
-- Sécurité renforcée des connexions bancaires, journaux de requêtes, imports et authentification. Changer le mot de passe du serveur exige le mot de passe actuel et déconnecte les sessions existantes.
-- Les passerelles SimpleFIN privées exigent une liste explicite d'adresses autorisées sur le serveur (simplefinAllowedNetworks dans /data/config.json) ; après la mise à jour, autorisez l'IP de la passerelle et redémarrez le service avant de la reconnecter si vous en utilisez une. Le SimpleFIN public ne nécessite aucun changement.
+- Des clés d'API par budget, créées et révoquées dans les paramètres de Sécurité, permettent aux scripts de télécharger, mettre à jour et synchroniser avec la banque les budgets choisis.
+- La synchronisation bancaire Enable Banking et Akahu ne nécessite plus de fonctionnalité expérimentale ; planification budgétaire jusqu'à 5 ans à l'avance ; filtres de date et de montant « est entre » ; rapports personnalisés trimestriels ; une page Étiquettes sur mobile ; couleurs d'accentuation des thèmes.
+- Corrections de la synchronisation après l'import d'un budget à long historique, d'un appareil à l'horloge erronée qui cassait la synchronisation pour tous, de rapports absents sur d'autres appareils et de plusieurs problèmes de synchronisation Enable Banking, Akahu, Pluggy et SimpleFIN.
+- Si vous budgétez dans une devise sans décimales (comme le yen, le won ou le rial), saisissez à nouveau les montants de budget, de règles et d'échéanciers entrés dans cette devise avant cette mise à jour. Les modèles d'objectifs ne sont pas concernés ; les exécuter à nouveau corrige les montants qu'ils fixent.
 
-Notes de version complètes : https://actualbudget.org/blog/release-26.11.0`,
+Notes de version complètes : https://actualbudget.org/blog/release-26.12.0`,
   },
   migrations: {
     up: async ({ effects }) => {},
